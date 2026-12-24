@@ -21,68 +21,62 @@
     <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gethittheroad.com/#organization","name":"HitTheRoad","url":"https://gethittheroad.com/","logo":{"@type":"ImageObject","url":"https://gethittheroad.com/logo.png"},"email":"mucahitgurbuzcompany@gmail.com","founder":{"@type":"Person","name":"Mücahit Gürbüz"},"sameAs":["https://www.youtube.com/@hittheroadapp","https://www.tiktok.com/@hittheroadapp","https://www.instagram.com/hittheroadapp/"]},{"@type":"WebPage","name":"HitTheRoad Terms of Service","url":"https://gethittheroad.com/terms","inLanguage":"en","dateModified":"2026-07-31","publisher":{"@id":"https://gethittheroad.com/#organization"},"about":{"@type":"Thing","name":"Terms of service"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"HitTheRoad","item":"https://gethittheroad.com/"},{"@type":"ListItem","position":2,"name":"Terms of Service","item":"https://gethittheroad.com/terms"}]}]}
     </script>
+    <meta name="theme-color" content="#FAF7F2" />
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <link rel="apple-touch-icon" href="./logo.png" />
     <style>
+      @font-face { font-family: "Bricolage Grotesque"; font-weight: 500 800; font-display: swap; src: url(https://gethittheroad.com/fonts/bricolage-latin-var.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+2000-206F, U+20AC, U+2122; }
+      @font-face { font-family: Figtree; font-weight: 400 800; font-display: swap; src: url(https://gethittheroad.com/fonts/figtree-latin-var.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+2000-206F, U+2190-2193, U+20AC, U+2122; }
       :root {
-        --canvas: #f4f3ef;
+        color-scheme: light dark;
+        --canvas: #faf7f2;
         --card: #ffffff;
-        --foreground: #264653;
-        --muted: #3a5f6d;
-        --border: #e5e7eb;
-        --secondary: #2a9d8f;
+        --foreground: #0f2a33;
+        --muted: #5d7076;
+        --border: #ece5da;
+        --link: #b93e0e;
+        --orange: #ff6b35;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --canvas: #0b1116;
-          --card: #1a232b;
-          --foreground: #f1f5f9;
-          --muted: #b3c0cc;
-          --border: #2a3642;
+          --canvas: #0a1b21;
+          --card: #132a31;
+          --foreground: #fff6ea;
+          --muted: #b8cdd2;
+          --border: #23414a;
+          --link: #ff9a73;
         }
       }
       * { box-sizing: border-box; }
       html, body { margin: 0; padding: 0; }
       body {
-        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+        font-family: Figtree, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
         background: var(--canvas);
         color: var(--foreground);
-        line-height: 1.65;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
       }
-      .container { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
-      a.back { color: var(--secondary); text-decoration: none; font-weight: 500; font-size: 14px; }
-      h1 { font-size: 36px; margin: 24px 0 8px; letter-spacing: -0.02em; }
-      .updated { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
-      .card {
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 16px;
-        padding: 28px;
-      }
-      h2 { font-size: 20px; margin: 28px 0 8px; letter-spacing: -0.01em; }
-      h2:first-child { margin-top: 0; }
+      .container { max-width: 760px; margin: 0 auto; padding: 32px 20px 56px; }
+      h1, h2 { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; text-wrap: balance; }
       p, li { color: var(--muted); margin: 0 0 12px; }
+      strong { color: var(--foreground); }
       ul { padding-left: 22px; margin: 0 0 12px; }
-      a { color: var(--secondary); }
-      footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
-          .fsoc {
-        display: flex;
-        gap: 12px;
-        justify-content: center;
-        margin-top: 18px;
-      }
-      .fsoc a {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 38px;
-        height: 38px;
-        border-radius: 50%;
-        color: #fff;
-        transition: transform 0.15s;
-      }
-      .fsoc a:hover { transform: translateY(-2px) scale(1.05); }
-      .fsoc .yt { background: #ff0000; }
-      .fsoc .tk { background: #161823; }
-      .fsoc .ig { background: radial-gradient(circle at 30% 110%, #ffdd55 0%, #ff543e 35%, #c837ab 65%, #4168c9 100%); }
+      a { color: var(--link); font-weight: 600; text-underline-offset: 3px; }
+      .card { background: var(--card); border-radius: 28px; padding: 32px; margin-bottom: 16px; }
+      .card p:last-child { margin-bottom: 0; }
+      footer { text-align: center; color: var(--muted); font-size: 14.5px; margin-top: 40px; }
+      footer a { margin: 0 6px; }
+      .fsoc { display: flex; gap: 10px; justify-content: center; margin: 0 0 20px; }
+      .fsoc a { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: 0; border-radius: 14px; background: var(--card); color: var(--foreground); }
+      .fsoc a:hover { background: var(--orange); color: #0f2a33; }
+      @media (max-width: 520px) { .card { padding: 24px 20px; border-radius: 24px; } }
+      .back { display: inline-flex; align-items: center; min-height: 44px; }
+      h1 { font-size: clamp(38px, 7vw, 60px); line-height: 1; letter-spacing: -0.04em; margin: 28px 0 12px; }
+      .updated { font-size: 15.5px; margin-bottom: 32px; }
+      h2 { font-size: 23px; line-height: 1.2; letter-spacing: -0.02em; margin: 36px 0 10px; }
+      h2:first-child { margin-top: 0; }
+      .meta { margin: 0 0 20px; }
+      .meta p { margin: 0 0 4px; }
     </style>
   </head>
   <body>
